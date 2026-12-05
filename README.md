@@ -6,6 +6,7 @@
   <a href="#proyectos-destacados">Proyectos</a> ·
   <a href="#tecnologías-y-herramientas">Tecnologías</a> ·
   <a href="#actividad-en-github">Actividad</a> ·
+  <a href="#contacto">Contacto</a> ·
   <a href="https://github.com/JerssonF?tab=repositories">Repositorios públicos</a>
 </p>
 
@@ -14,6 +15,14 @@
 Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs REST y bases de datos relacionales. He aplicado este enfoque a proyectos de comercio electrónico, gestión de inventario y operaciones bancarias, con migraciones de base de datos, entornos locales con Docker Compose y pruebas de flujos en el navegador.
 
 ## Proyectos destacados
+
+### Estanco · Punto de venta e inventario
+
+Aplicación local para registrar ventas, controlar existencias por lote y cuadrar caja. La demo recorre el flujo completo con datos ficticios, desde la apertura hasta el cierre del turno.
+
+[![Demostración de Estanco con datos ficticios](./proyectos/estanco-demo.gif)](./proyectos/estanco.md)
+
+[Leer el caso de estudio](./proyectos/estanco.md) · [Guía de instalación (requiere acceso)](https://github.com/JerssonF/Estanco/blob/main/README.md#inicio-rápido-para-desarrollo-en-linux)
 
 ### Shopping Cart · Repositorio público
 
@@ -26,7 +35,6 @@ Carrito de compras con Vue 3, un gateway y un servicio Spring Boot. Permite agre
 | Proyecto | Qué hace | Tecnologías |
 | --- | --- | --- |
 | **Prueba técnica bancaria** | Administra clientes, cuentas y movimientos. Registra anulaciones sin perder el historial y verifica flujos en el navegador. | Java, Spring, React, PostgreSQL, Playwright |
-| **Estanco** | Gestiona ventas, inventario por lotes, compras, proveedores y cierres de caja de una tienda. | Node.js, MariaDB |
 | **Parking** | Registra entradas y salidas de vehículos, aplica tarifas y gestiona turnos, pagos y tickets. | PHP, Bootstrap, MySQL / SQLite |
 | **Piscícola** | Centraliza el registro de estanques y sus mediciones en una interfaz web. | Node.js, MySQL, HTML, CSS y JavaScript |
 | **Hejo SAS** | Sitio corporativo con páginas de servicios, información de la empresa y formulario de contacto. | React, TypeScript, Vite |
@@ -72,3 +80,7 @@ Carrito de compras con Vue 3, un gateway y un servicio Spring Boot. Permite agre
     <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=tokyonight" alt="Gráfico de contribuciones de JerssonF durante el último año">
   </a>
 </p>
+
+## Contacto
+
+[Correo electrónico](mailto:jersson315@gmail.com) · [WhatsApp +57 313 343 8020](https://wa.me/573133438020)

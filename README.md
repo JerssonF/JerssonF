@@ -1,8 +1,6 @@
-<h1 align="center">Hola, soy Jersson Fabián Buitrago Murcia 👋</h1>
+<h1 align="center">Jersson Fabián Buitrago Murcia</h1>
 
-<p align="center">
-  <img src="./Img/banner.png" width="700" alt="Jersson Fabián Buitrago · Ingeniería de Sistemas en CORHUILA">
-</p>
+<p align="center"><strong>Desarrollo de software · Aplicaciones web · APIs REST</strong></p>
 
 <p align="center">
   <a href="https://github.com/JerssonF?tab=repositories"><img src="https://img.shields.io/badge/Ver_repositorios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorios en GitHub"></a>
@@ -11,48 +9,31 @@
 
 ## 👨‍💻 Sobre mí
 
-Estudio **Ingeniería de Sistemas** en la Corporación Universitaria del Huila (CORHUILA), en Neiva, Colombia. Mis proyectos combinan interfaces web, APIs REST y bases de datos. En GitHub también comparto prácticas de programación móvil y minería de datos.
+Desarrollo aplicaciones web que integran interfaces, APIs REST y bases de datos. Me interesa cómo se conectan estos componentes y cómo facilitar la puesta en marcha de un proyecto.
 
 ## 🛠️ Tecnologías
 
-![Java, Vue.js, PostgreSQL, Maven, Docker y Git](https://skillicons.dev/icons?i=java,vue,postgres,maven,docker,git)
-
-También he trabajado con **SQL, Liquibase y RStudio** en los proyectos de abajo.
+![Java, Vue.js, Maven, Docker y Git](https://skillicons.dev/icons?i=java,vue,maven,docker,git)
 
 ## Proyectos destacados
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Shopping Cart</strong><br>
-      <sub>Vue.js, Java, Liquibase y Docker Compose</sub>
-      <p>Carrito de compras con API REST, gateway y migraciones de base de datos.</p>
-      <a href="https://github.com/JerssonF/shopping_cart"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-35495E?style=for-the-badge&logo=vue.js&logoColor=white" alt="Ver código de Shopping Cart"></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Bases de Datos II</strong><br>
-      <sub>PostgreSQL y SQL</sub>
-      <p>Consultas, funciones, triggers y tablas temporales.</p>
-      <a href="https://github.com/JerssonF/Base_de_Datos_II"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Ver código de Bases de Datos II"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Programación Móvil</strong><br>
-      <sub>Desarrollo móvil</sub>
-      <p>Actividades y entregas del curso de programación móvil.</p>
-      <a href="https://github.com/JerssonF/Programacion_movil"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-246F50?style=for-the-badge&logo=android&logoColor=white" alt="Ver código de Programación Móvil"></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Minería de Datos</strong><br>
-      <sub>RStudio</sub>
-      <p>Ejercicios de minería de datos y un taller de RStudio.</p>
-      <a href="https://github.com/JerssonF/Mineria-de-Datos"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-276DC3?style=for-the-badge&logo=rstudio&logoColor=white" alt="Ver código de Minería de Datos"></a>
-    </td>
-  </tr>
-</table>
+### Shopping Cart
 
-[Arquitectura de Software](https://github.com/JerssonF/Arquitectura_de_Software) · [Calidad de Software](https://github.com/JerssonF/Calidad-de-Software) · [Microcontroladores](https://github.com/JerssonF/Microcontroladores)
+Carrito de compras con una interfaz en Vue.js, una API REST en Java y un gateway. Incluye migraciones con Liquibase y una guía para ejecutar el proyecto con Docker Compose.
+
+<a href="https://github.com/JerssonF/shopping_cart"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-35495E?style=for-the-badge&logo=vue.js&logoColor=white" alt="Ver código de Shopping Cart"></a>
+
+## 🔒 Proyectos privados
+
+- `Billar`
+- `Estanco`
+- `Hejo_Sas`
+- `Invitacion`
+- `manual`
+- `Parking`
+- `Piscicola`
+- `prueba-tecnica-bancaria`
+- `tutor-educativo-inteligente`
 
 ## 📊 Actividad en GitHub
 

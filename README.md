@@ -3,30 +3,57 @@
 <p align="center"><strong>Desarrollador</strong></p>
 
 <p align="center">
-  <a href="#proyectos-privados">Proyectos</a> ·
+  <a href="mailto:jersson315@gmail.com"><img src="https://img.shields.io/badge/Correo-175967?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Enviar correo a Jersson"></a>
+  <a href="https://wa.me/573133438020"><img src="https://img.shields.io/badge/WhatsApp-175967?style=flat-square&amp;logo=whatsapp&amp;logoColor=white" alt="Abrir chat de WhatsApp con Jersson"></a>
+</p>
+
+<p align="center">
+  <a href="#proyectos-destacados">Proyectos</a> ·
   <a href="#tecnologías-y-herramientas">Tecnologías</a> ·
   <a href="#actividad-en-github">Actividad</a> ·
-  <a href="#contacto">Contacto</a> ·
   <a href="https://github.com/JerssonF?tab=repositories">Repositorios públicos</a>
 </p>
 
 ## Sobre mí
 
-Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs REST y bases de datos relacionales. He aplicado este enfoque a proyectos de operaciones bancarias y gestión de servicios, con migraciones de base de datos, entornos locales con Docker Compose y pruebas de flujos en el navegador.
+Desarrollo aplicaciones web con APIs REST y bases de datos relacionales. Mis proyectos incluyen gestión de cuentas y movimientos bancarios, control de parqueaderos y sitios corporativos.
 
-## Proyectos privados
+## Proyectos destacados
+
+### Prueba técnica bancaria
+
+Gestiona clientes, cuentas y movimientos. Permite anular operaciones conservando el historial e incluye pruebas de flujos en el navegador.
+
+**Java · Spring · React · PostgreSQL · Playwright**
+
+### Parking
+
+Registra entradas y salidas de vehículos, calcula tarifas y gestiona turnos, pagos y tickets.
+
+**PHP · Bootstrap · MySQL · SQLite**
+
+### Hejo SAS
+
+Sitio corporativo que presenta los servicios de la empresa y permite contactar al equipo mediante un formulario.
+
+**React · TypeScript · Vite**
+
+<details>
+<summary>Otros proyectos privados</summary>
 
 | Proyecto | Qué hace | Tecnologías |
 | --- | --- | --- |
-| **Prueba técnica bancaria** | Administra clientes, cuentas y movimientos. Registra anulaciones sin perder el historial y verifica flujos en el navegador. | Java, Spring, React, PostgreSQL, Playwright |
-| **Parking** | Registra entradas y salidas de vehículos, aplica tarifas y gestiona turnos, pagos y tickets. | PHP, Bootstrap, MySQL / SQLite |
 | **Piscícola** | Centraliza el registro de estanques y sus mediciones en una interfaz web. | Node.js, MySQL, HTML, CSS y JavaScript |
-| **Hejo SAS** | Sitio corporativo con páginas de servicios, información de la empresa y formulario de contacto. | React, TypeScript, Vite |
 | **Tutor educativo inteligente** | Permite crear, responder y calificar cuestionarios desde la web o la consola. Integra IA para generar preguntas y conversar. | Python, Groq |
+
+</details>
 
 ## Tecnologías y herramientas
 
-![Java, Spring, PHP, Laravel, Node.js, Python, TypeScript, React, Vue.js y Vite](https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,python,ts,react,vue,vite&perline=5)
+![Java, Spring, React, PostgreSQL, Docker y Visual Studio Code](https://skillicons.dev/icons?i=java,spring,react,postgres,docker,vscode&perline=6)
+
+<details>
+<summary>Ver todas las tecnologías y herramientas</summary>
 
 | Área | Tecnologías |
 | --- | --- |
@@ -36,7 +63,7 @@ Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs R
 | Compilación y dependencias | Maven, Gradle, npm y Composer |
 | Contenedores | Docker Compose |
 
-### Herramientas de desarrollo
+**Herramientas de desarrollo**
 
 | Uso | Aplicaciones y herramientas |
 | --- | --- |
@@ -48,23 +75,12 @@ Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs R
 | Diagramación y planificación | <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="18" height="18" alt=""> diagrams.net · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/trello/trello-original.svg" width="18" height="18" alt=""> Trello · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" width="18" height="18" alt=""> Canva |
 | Simulación de redes | <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="18" height="18" alt=""> Cisco Packet Tracer |
 
+</details>
+
 ## Actividad en GitHub
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=JerssonF.JerssonF&amp;left_text=Visitas" alt="Contador de visitas al perfil">
-</p>
-
-<p align="center">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JerssonF&amp;theme=tokyonight" alt="Estadísticas de GitHub de JerssonF">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JerssonF&amp;theme=tokyonight" alt="Lenguajes más frecuentes por repositorio">
-</p>
 
 <p align="center">
   <a href="https://github.com/JerssonF?tab=overview">
     <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=tokyonight" alt="Gráfico de contribuciones de JerssonF durante el último año">
   </a>
 </p>
-
-## Contacto
-
-[Correo electrónico](mailto:jersson315@gmail.com) · [WhatsApp +57 313 343 8020](https://wa.me/573133438020)

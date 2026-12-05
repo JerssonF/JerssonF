@@ -1,6 +1,6 @@
 <h1 align="center">Jersson Fabián Buitrago Murcia</h1>
 
-<p align="center"><strong>Desarrollo full stack · Aplicaciones web · APIs REST</strong></p>
+<p align="center"><strong>Desarrollador</strong></p>
 
 <p align="center">
   <a href="#proyectos-destacados">Proyectos</a> ·

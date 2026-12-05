@@ -3,7 +3,7 @@
 <p align="center"><strong>Desarrollador</strong></p>
 
 <p align="center">
-  <a href="#proyectos-destacados">Proyectos</a> ·
+  <a href="#proyectos-privados">Proyectos</a> ·
   <a href="#tecnologías-y-herramientas">Tecnologías</a> ·
   <a href="#actividad-en-github">Actividad</a> ·
   <a href="#contacto">Contacto</a> ·
@@ -12,25 +12,9 @@
 
 ## Sobre mí
 
-Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs REST y bases de datos relacionales. He aplicado este enfoque a proyectos de comercio electrónico, gestión de inventario y operaciones bancarias, con migraciones de base de datos, entornos locales con Docker Compose y pruebas de flujos en el navegador.
+Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs REST y bases de datos relacionales. He aplicado este enfoque a proyectos de operaciones bancarias y gestión de servicios, con migraciones de base de datos, entornos locales con Docker Compose y pruebas de flujos en el navegador.
 
-## Proyectos destacados
-
-### Estanco · Punto de venta e inventario
-
-Aplicación local para registrar ventas, controlar existencias por lote y cuadrar caja. La demo recorre el flujo completo con datos ficticios, desde la apertura hasta el cierre del turno.
-
-[![Demostración de Estanco con datos ficticios](./proyectos/estanco-demo.gif)](./proyectos/estanco.md)
-
-[Leer el caso de estudio](./proyectos/estanco.md) · [Guía de instalación (requiere acceso)](https://github.com/JerssonF/Estanco/blob/main/README.md#inicio-rápido-para-desarrollo-en-linux)
-
-### Shopping Cart · Repositorio público
-
-Carrito de compras con Vue 3, un gateway y un servicio Spring Boot. Permite agregar, actualizar y eliminar productos, calcular el total y recuperar el carrito. Usa PostgreSQL con migraciones de Liquibase e incluye Docker Compose para el entorno local.
-
-[Explorar el código en Develop](https://github.com/JerssonF/shopping_cart/tree/Develop) · [Consultar la documentación](https://github.com/JerssonF/shopping_cart/blob/Develop/README.md)
-
-## 🔒 Selección de proyectos privados
+## Proyectos privados
 
 | Proyecto | Qué hace | Tecnologías |
 | --- | --- | --- |

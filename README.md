@@ -1,35 +1,25 @@
 <h1 align="center">Jersson Fabián Buitrago Murcia</h1>
 
-<p align="center"><strong>Desarrollo de software · Aplicaciones web · APIs REST</strong></p>
+<p align="center"><strong>Desarrollo full stack · Aplicaciones web · APIs REST</strong></p>
 
 <p align="center">
-  <a href="https://github.com/JerssonF?tab=repositories"><img src="https://img.shields.io/badge/Ver_repositorios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorios en GitHub"></a>
-  <a href="https://github.com/JerssonF#proyectos-destacados"><img src="https://img.shields.io/badge/Proyectos_destacados-246F50?style=for-the-badge&logo=github&logoColor=white" alt="Ir a proyectos destacados"></a>
+  <a href="#proyectos-destacados">Proyectos</a> ·
+  <a href="#tecnologías-y-herramientas">Tecnologías</a> ·
+  <a href="#actividad-en-github">Actividad</a> ·
+  <a href="https://github.com/JerssonF?tab=repositories">Repositorios públicos</a>
 </p>
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-Desarrollo aplicaciones web que integran interfaces, APIs REST y bases de datos. Me interesa cómo se conectan estos componentes y cómo facilitar la puesta en marcha de un proyecto.
-
-## 🛠️ Tecnologías y entorno de desarrollo
-
-![Java, Spring, PHP, Laravel, Node.js, Python, TypeScript, React, Vue.js y Vite](https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,python,ts,react,vue,vite&perline=5)
-
-| Área | Tecnologías |
-| --- | --- |
-| Frontend | TypeScript, JavaScript, React, Vue.js, Vite, HTML y CSS |
-| Backend y APIs | Java, Spring, PHP, Laravel, Node.js y Python |
-| Datos y migraciones | PostgreSQL, MySQL, MariaDB, SQLite y Liquibase |
-| Desarrollo y pruebas | Git, Docker Compose, Maven, Composer y Playwright |
-| IDE y editor | IntelliJ IDEA y Visual Studio Code |
+Desarrollo aplicaciones web que conectan interfaces en React o Vue.js con APIs REST y bases de datos relacionales. He aplicado este enfoque a proyectos de comercio electrónico, gestión de inventario y operaciones bancarias, con migraciones de base de datos, entornos locales con Docker Compose y pruebas de flujos en el navegador.
 
 ## Proyectos destacados
 
-### Shopping Cart
+### Shopping Cart · Repositorio público
 
-Carrito de compras con una interfaz en Vue.js, una API REST en Java y un gateway. Incluye migraciones con Liquibase y una guía para ejecutar el proyecto con Docker Compose.
+Carrito de compras con Vue 3, un gateway y un servicio Spring Boot. Permite agregar, actualizar y eliminar productos, calcular el total y recuperar el carrito. Usa PostgreSQL con migraciones de Liquibase e incluye Docker Compose para el entorno local.
 
-<a href="https://github.com/JerssonF/shopping_cart"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-35495E?style=for-the-badge&logo=vue.js&logoColor=white" alt="Ver código de Shopping Cart"></a>
+[Explorar el código en Develop](https://github.com/JerssonF/shopping_cart/tree/Develop) · [Consultar la documentación](https://github.com/JerssonF/shopping_cart/blob/Develop/README.md)
 
 ## 🔒 Selección de proyectos privados
 
@@ -42,10 +32,31 @@ Carrito de compras con una interfaz en Vue.js, una API REST en Java y un gateway
 | **Hejo SAS** | Sitio corporativo con páginas de servicios, información de la empresa y formulario de contacto. | React, TypeScript, Vite |
 | **Tutor educativo inteligente** | Permite crear, responder y calificar cuestionarios desde la web o la consola. Integra IA para generar preguntas y conversar. | Python, Groq |
 
-## 📊 Actividad en GitHub
+## Tecnologías y herramientas
+
+![Java, Spring, PHP, Laravel, Node.js, Python, TypeScript, React, Vue.js y Vite](https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,python,ts,react,vue,vite&perline=5)
+
+| Área | Tecnologías |
+| --- | --- |
+| Frontend | TypeScript, JavaScript, React, Vue.js, Vite, HTML y CSS |
+| Backend y APIs | Java, Spring, PHP, Laravel, Node.js y Python |
+| Datos y migraciones | PostgreSQL, MySQL, MariaDB, SQLite y Liquibase |
+| Desarrollo y pruebas | Git, Docker Compose, Maven, Composer y Playwright |
+| IDE y editor | IntelliJ IDEA y Visual Studio Code |
+
+## Actividad en GitHub
 
 <p align="center">
-  <a href="https://github.com/JerssonF">
-    <img src="https://streak-stats.demolab.com/?user=JerssonF&theme=github-dark" alt="Estadísticas de contribuciones de JerssonF">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=JerssonF.JerssonF&amp;left_text=Visitas" alt="Contador de visitas al perfil">
+</p>
+
+<p align="center">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JerssonF&amp;theme=tokyonight" alt="Estadísticas de GitHub de JerssonF">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JerssonF&amp;theme=tokyonight" alt="Lenguajes más frecuentes por repositorio">
+</p>
+
+<p align="center">
+  <a href="https://github.com/JerssonF?tab=overview">
+    <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=tokyonight" alt="Gráfico de contribuciones de JerssonF durante el último año">
   </a>
 </p>

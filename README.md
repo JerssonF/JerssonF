@@ -41,8 +41,20 @@ Carrito de compras con Vue 3, un gateway y un servicio Spring Boot. Permite agre
 | Frontend | TypeScript, JavaScript, React, Vue.js, Vite, HTML y CSS |
 | Backend y APIs | Java, Spring, PHP, Laravel, Node.js y Python |
 | Datos y migraciones | PostgreSQL, MySQL, MariaDB, SQLite y Liquibase |
-| Desarrollo y pruebas | Git, Docker Compose, Maven, Composer y Playwright |
-| IDE y editor | IntelliJ IDEA y Visual Studio Code |
+| Compilación y dependencias | Maven, Gradle, npm y Composer |
+| Contenedores | Docker Compose |
+
+### Herramientas de desarrollo
+
+| Uso | Aplicaciones y herramientas |
+| --- | --- |
+| IDE y editores | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="18" height="18" alt=""> Visual Studio Code · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/intellij/intellij-original.svg" width="18" height="18" alt=""> IntelliJ IDEA · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/androidstudio/androidstudio-original.svg" width="18" height="18" alt=""> Android Studio · <img src="https://cdn.simpleicons.org/apachenetbeanside/1B84D0" width="18" height="18" alt=""> Apache NetBeans |
+| APIs y datos | <img src="https://cdn.simpleicons.org/postman/FF6C37" width="18" height="18" alt=""> Postman · <img src="https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/pgadmin/static/img/logo-128.png" width="18" height="18" alt=""> pgAdmin 4 · <img src="https://cdn.simpleicons.org/phpmyadmin/738AC9" width="18" height="18" alt=""> phpMyAdmin · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rstudio/rstudio-original.svg" width="18" height="18" alt=""> RStudio |
+| Entorno local | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="18" height="18" alt=""> Docker Desktop · <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="18" height="18" alt=""> XAMPP · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/powershell/powershell-original.svg" width="18" height="18" alt=""> PowerShell |
+| Pruebas | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" width="18" height="18" alt=""> Playwright · <img src="https://cdn.simpleicons.org/vitest/87A842" width="18" height="18" alt=""> Vitest · <img src="https://cdn.simpleicons.org/junit5/25A162" width="18" height="18" alt=""> JUnit |
+| Versionado e integración continua | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="18" height="18" alt=""> Git · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" width="18" height="18" alt=""> GitHub Actions |
+| Diagramación y planificación | <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="18" height="18" alt=""> diagrams.net · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/trello/trello-original.svg" width="18" height="18" alt=""> Trello · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" width="18" height="18" alt=""> Canva |
+| Simulación de redes | <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="18" height="18" alt=""> Cisco Packet Tracer |
 
 ## Actividad en GitHub
 

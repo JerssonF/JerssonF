@@ -87,6 +87,47 @@ React · TypeScript · Vite
 
 </details>
 
+## Estadísticas de tecnologías
+
+Revisión del **5 de diciembre de 2026** sobre **61 repositorios accesibles**, incluidas bifurcaciones y plantillas. Cada tecnología cuenta una vez por repositorio donde aparece.
+
+<p align="center">
+  <img src="./Img/estadisticas-tecnologias.png" width="700" alt="Gráfico de barras con el número de repositorios por lenguaje, IDE y herramienta. Los valores están en la tabla desplegable.">
+</p>
+
+<details>
+<summary>Ver cifras y método de conteo</summary>
+
+Se revisaron las ramas predeterminadas. Los lenguajes se identificaron por la extensión de los archivos de código fuente, fuera de carpetas de dependencias, documentación y compilación. Los IDE se contaron mediante configuraciones o guías de instalación, y las herramientas mediante manifiestos y archivos de configuración. Un repositorio puede aparecer en varias barras.
+
+| Grupo | Tecnología | Repositorios |
+| --- | --- | ---: |
+| Lenguajes y marcado | HTML | 20 |
+| Lenguajes y marcado | CSS | 17 |
+| Lenguajes y marcado | JavaScript | 17 |
+| Lenguajes y marcado | Java | 6 |
+| Lenguajes y marcado | SQL | 6 |
+| Lenguajes y marcado | TypeScript | 6 |
+| Lenguajes y marcado | PowerShell | 5 |
+| Lenguajes y marcado | Python | 4 |
+| Lenguajes y marcado | Vue | 3 |
+| Lenguajes y marcado | PHP | 2 |
+| Lenguajes y marcado | Shell | 2 |
+| Lenguajes y marcado | Kotlin | 1 |
+| IDE y editores | Visual Studio Code | 16 |
+| IDE y editores | Android Studio | 2 |
+| IDE y editores | Apache NetBeans | 2 |
+| Herramientas de desarrollo | GitHub Actions | 19 |
+| Herramientas de desarrollo | npm | 15 |
+| Herramientas de desarrollo | Dev Containers | 9 |
+| Herramientas de desarrollo | Docker Compose | 4 |
+| Herramientas de desarrollo | Maven | 4 |
+| Herramientas de desarrollo | Playwright | 3 |
+| Herramientas de desarrollo | Composer | 2 |
+| Herramientas de desarrollo | Gradle | 2 |
+
+</details>
+
 ## Actividad en GitHub
 
 <p align="center">

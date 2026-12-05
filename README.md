@@ -37,12 +37,10 @@ Carrito de compras con una interfaz en Vue.js, una API REST en Java y un gateway
 | --- | --- | --- |
 | **Prueba técnica bancaria** | Administra clientes, cuentas y movimientos. Registra anulaciones sin perder el historial y verifica flujos en el navegador. | Java, Spring, React, PostgreSQL, Playwright |
 | **Estanco** | Gestiona ventas, inventario por lotes, compras, proveedores y cierres de caja de una tienda. | Node.js, MariaDB |
-| **Billar** | Controla mesas, sesiones de juego, tarifas, consumos y resúmenes de caja. | Laravel, Vue.js, MySQL |
 | **Parking** | Registra entradas y salidas de vehículos, aplica tarifas y gestiona turnos, pagos y tickets. | PHP, Bootstrap, MySQL / SQLite |
 | **Piscícola** | Centraliza el registro de estanques y sus mediciones en una interfaz web. | Node.js, MySQL, HTML, CSS y JavaScript |
 | **Hejo SAS** | Sitio corporativo con páginas de servicios, información de la empresa y formulario de contacto. | React, TypeScript, Vite |
 | **Tutor educativo inteligente** | Permite crear, responder y calificar cuestionarios desde la web o la consola. Integra IA para generar preguntas y conversar. | Python, Groq |
-| **Invitación digital** | Presenta una invitación en una página web adaptable a móviles. | HTML y CSS |
 
 ## 📊 Actividad en GitHub
 

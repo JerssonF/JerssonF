@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Img/franja-desarrollo.webp" width="900" alt="Ilustración de una interfaz web conectada a una API y una base de datos">
+</p>
+
 <h1 align="center">Jersson Fabián Buitrago Murcia</h1>
 
 <p align="center"><strong>Desarrollador</strong></p>
@@ -20,23 +24,29 @@ Desarrollo aplicaciones web con APIs REST y bases de datos relacionales. Mis pro
 
 ## Proyectos destacados
 
-### Prueba técnica bancaria
+### Banca · Gestión de cuentas
 
-Gestiona clientes, cuentas y movimientos. Permite anular operaciones conservando el historial e incluye pruebas de flujos en el navegador.
+La prueba técnica administra clientes, cuentas y movimientos bancarios.
 
-**Java · Spring · React · PostgreSQL · Playwright**
+**Trazabilidad de operaciones.** Las anulaciones conservan el historial de movimientos. Playwright verifica los flujos en el navegador.
 
-### Parking
+Java · Spring · React · PostgreSQL · Playwright
 
-Registra entradas y salidas de vehículos, calcula tarifas y gestiona turnos, pagos y tickets.
+### Parking · Control de turnos
 
-**PHP · Bootstrap · MySQL · SQLite**
+Registra entradas y salidas de vehículos, pagos y tickets.
 
-### Hejo SAS
+**Reglas de operación.** Aplica tarifas y permite gestionar la apertura y el cierre de caja por turno.
 
-Sitio corporativo que presenta los servicios de la empresa y permite contactar al equipo mediante un formulario.
+PHP · Bootstrap · MySQL · SQLite
 
-**React · TypeScript · Vite**
+### Hejo SAS · Sitio corporativo
+
+Presenta los servicios y la información de la empresa.
+
+**Diseño de interfaces web.** Organiza el contenido en páginas de servicios, información corporativa y contacto. Incluye un formulario para comunicarse con la empresa.
+
+React · TypeScript · Vite
 
 <details>
 <summary>Otros proyectos privados</summary>
@@ -81,6 +91,10 @@ Sitio corporativo que presenta los servicios de la empresa y permite contactar a
 
 <p align="center">
   <a href="https://github.com/JerssonF?tab=overview">
-    <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=tokyonight" alt="Gráfico de contribuciones de JerssonF durante el último año">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=github_dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=github">
+      <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JerssonF&amp;theme=github" alt="Gráfico de contribuciones de JerssonF durante el último año">
+    </picture>
   </a>
 </p>

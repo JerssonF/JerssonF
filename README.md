@@ -4,7 +4,7 @@
 
 <h1 align="center">Jersson Fabián Buitrago Murcia</h1>
 
-<p align="center"><strong>Desarrollador</strong></p>
+<p align="center"><strong></strong></p>
 
 <p align="center">
   <a href="mailto:jersson315@gmail.com"><img src="https://img.shields.io/badge/Correo-175967?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Enviar correo a Jersson"></a>
